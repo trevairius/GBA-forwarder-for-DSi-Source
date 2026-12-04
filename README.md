@@ -15,6 +15,6 @@ Windows x64, a FAT32 SD card with working HiyaCFW SDNAND, GBARunner2 and nds-boo
 No bundled external game catalog or remote artwork downloads. A limited built-in game identification table is included. Optional local catalog import is supported in Settings. No commercial ROMs or BIOS files are supplied as separate files. Nintendo and its product names are trademarks of their respective owners; this project is not affiliated with or endorsed by Nintendo.
 
 ## Build and status
-Follow [BUILD.md](BUILD.md) to reconstruct the exact template before running Build-EXE.cmd. The maintainer reported ten successful functional tests each for the private local and cloud builds. This separate checkout has not been independently built. See LOCAL-TEST-RESULTS.md.
+Follow [BUILD.md](BUILD.md) to reconstruct the exact template before running Build-EXE.cmd. The maintainer reconstructed the exact DSi template and built the Windows application from a fresh public source checkout. Local, cloud and independent builds each passed ten functional tests (30/30 combined). See [BUILD-VERIFICATION.md](BUILD-VERIFICATION.md) for results and limitations.
 
 Original application code: GPL-3.0-or-later (LICENSE and LICENSING.md). The modified template retains upstream terms and notices. See THIRD-PARTY-NOTICES.md and SOURCE-AVAILABILITY.md. Public binary distribution remains on hold.

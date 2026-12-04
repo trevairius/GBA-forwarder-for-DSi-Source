@@ -82,4 +82,4 @@ Preliminary SignPath eligibility feedback does
 not constitute formal signing approval.
 
 This policy describes intended controls.
-The maintainer confirmed two-factor authentication, read-only default workflow permissions, disabled Actions pull-request approval, and enabled dependency graph and Dependabot alerts and security updates. Review security alerts before release approval. These controls were reported for the original private repository; signing authorization and controls for the new repository remain pending.
+The maintainer confirmed two-factor authentication, read-only default workflow permissions, disabled Actions pull-request approval, and enabled dependency graph and Dependabot alerts and security updates. Review security alerts before release approval. The maintainer subsequently confirmed baseline security controls for the public source repository, including dependency monitoring, secret scanning, push protection, restricted default workflow permissions and protection against main branch deletion and force pushes. Final release workflow protections and signing authorization remain pending.
