@@ -1,0 +1,10 @@
+Version 1.7.4 - unsigned Windows build
+Build using Build-EXE.cmd on a trusted Windows PC. No administrator elevation is requested by the application. The build uses a separate virtual environment, pinned dependencies, pip check, clean PyInstaller build, no UPX and version resources. No external catalog is bundled or fetched. A limited built-in game identification table is included. Dependencies are version-pinned and hash-locked. GitHub Actions references are pinned to commit SHAs.
+
+Scan the final EXE with Microsoft Defender (right-click, Show more options, Scan with Microsoft Defender, where available). Submit suspected false positives to https://www.microsoft.com/en-us/wdsi/filesubmission (select software developer). Do not disable Smart App Control or add antivirus exclusions. An unsigned EXE may still be blocked even after a clean scan. Microsoft submission is not a guarantee of approval.
+
+Copy the .sha256 alongside the EXE. Compare Get-FileHash -Algorithm SHA256 with the original hash on a trusted channel. Verify-EXE.ps1 checks the local build and reports signature status; it does not override execution policy. A checksum is not a signature. No trusted signature is included. If you obtain a trusted signing certificate, sign with Microsoft's SignTool and regenerate the checksum after signing. No private keys are bundled.
+
+The maintainer completed local and private cloud Windows builds and reported successful functional testing. Independent malware analysis and security certification have not been established. The application and DSi template source are included for review; compiled binaries are excluded.
+
+**v1.7.4 candidate:** No bundled external catalog or remote artwork downloads. Local artwork and optional local catalog import are supported. The maintainer reported successful Windows testing of both local and private cloud builds. Licensing evidence and artwork creation history have been collected. Draft distribution license and corresponding source packages have been prepared. Final redistribution review remains pending.

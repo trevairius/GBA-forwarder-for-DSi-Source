@@ -1,0 +1,23 @@
+.build-venv/
+__pycache__/
+build/
+dist/
+*.spec
+*.exe
+*.sha256
+wheelhouse/
+
+# Source-only publication safeguards
+*.nds
+*.gba
+*.exe
+*.dll
+*.elf
+*.o
+*.a
+*.bin
+*.msi
+*.pfx
+*.p12
+*.key
+*.sav

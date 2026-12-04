@@ -1,0 +1,2 @@
+# CI status — source edition
+No automated executable workflow is included. The original private repository retains its restricted manual workflow. Private local and cloud builds used Build-CI.py, Python 3.13.17 and pinned dependencies; action references were pinned to commit SHAs. The maintainer reported ten successful tests for each build. Public build and signing workflows remain pending binary compliance and signing approval.

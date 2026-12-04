@@ -1,0 +1,9 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1,7,4,0), prodvers=(1,7,4,0), mask=0x3f, flags=0, OS=0x40004, fileType=1, subtype=0, date=(0,0)),
+  kids=[StringFileInfo([StringTable('040904B0', [
+    StringStruct('FileDescription','GBA Forwarder Generator'),
+    StringStruct('FileVersion','1.7.4.0'),
+    StringStruct('InternalName','GBAForwarderStandalone'),
+    StringStruct('OriginalFilename','GBAForwarderStandalone-v1.7.4.exe'),
+    StringStruct('ProductName','GBA Forwarder Generator'),
+    StringStruct('ProductVersion','1.7.4')])]), VarFileInfo([VarStruct('Translation',[1033,1200])])])

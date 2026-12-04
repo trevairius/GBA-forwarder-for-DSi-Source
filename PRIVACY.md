@@ -1,0 +1,2 @@
+# Privacy — v1.7.3 candidate
+The application reads ROM headers and computes checksums locally. It does not download artwork or catalogs. Settings, custom icons, artwork history and imported catalog are stored under %LOCALAPPDATA%\GBAForwarderGenerator-v171 (home-directory fallback). User-selected images and catalog files are processed locally. No telemetry or network requests are implemented in the reviewed application source. Build tooling downloads Python dependencies; this is not a network traffic audit. No existing v1.6.7 settings or saves are deleted.
