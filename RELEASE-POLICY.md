@@ -74,7 +74,7 @@ the signing provider where applicable.
 
 ## Current restrictions
 
-The original development repository remains private. This separate source edition permits the verified root GBA-Template.nds and companion source and license archives following publication review. Standalone Windows executables and the active executable workflow remain excluded.
+The original development repository remains private. This separate source edition permits the verified root GBA-Template.nds and companion source and license archives following publication review. Standalone Windows executables remain excluded from the source tree. The narrowly scoped unsigned preview exception below permits distribution through GitHub Releases only. An active executable workflow remains excluded pending review.
 
 No signing provider is currently configured.
 
@@ -83,3 +83,35 @@ not constitute formal signing approval.
 
 This policy describes intended controls.
 The maintainer confirmed two-factor authentication, read-only default workflow permissions, disabled Actions pull-request approval, and enabled dependency graph and Dependabot alerts and security updates. Review security alerts before release approval. The maintainer subsequently confirmed baseline security controls for the public source repository, including dependency monitoring, secret scanning, push protection, restricted default workflow permissions and protection against main branch deletion and force pushes. Final release workflow protections and signing authorization remain pending.
+
+## Unsigned v1.7.4 preview exception
+
+The maintainer may authorize a clearly labeled unsigned
+v1.7.4 GitHub pre-release using the previously reviewed
+standalone Windows executable.
+
+Authorized executable:
+GBAForwarderStandalone-v1.7.4.exe
+
+SHA256:
+2c2326cd0b13309016ed96a050fd60c35fcf63f42a372ef87e1b119d28c76f56
+
+The preview must:
+
+- Be identified as an unsigned pre-release.
+- Include the reviewed corresponding-source archive.
+- Include the reviewed distribution-license archive.
+- Include SHA256 checksums for all three release assets.
+- Disclose the absence of a digital signature.
+- Provide private vulnerability reporting.
+- Receive final maintainer publication authorization.
+
+The preview must not be represented as a signed release,
+a SignPath-approved artifact or a security-certified build.
+
+This exception does not authorize other unsigned binaries,
+unreviewed executables or arbitrary signing requests.
+
+The official signed release remains subject to the approved
+build workflow, signing authorization and verification
+requirements described above.
