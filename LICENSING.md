@@ -39,8 +39,16 @@ The original application license has been approved.
 
 Final third-party redistribution and corresponding
 source requirements remain subject to review before
-public binary distribution.
+official Windows executable distribution.
 
 ## Reported redistribution permissions
 
 The maintainer reports that Microsoft confirmed redistribution of the bundled runtime DLLs in the standalone executable through public GitHub releases alongside GPL-3.0-or-later application code, with no additional requirements; upstream permission covers modification, GPLv3 source redistribution, compiled template redistribution, bundling and public GitHub distribution; devkitPro gave the go-ahead. Original responses and grantor authority have not been independently reviewed. Applicable third-party terms remain in force.
+
+## Included DSi template
+
+The source edition includes the verified compiled DSi template together with its modified source and companion source and license archives.
+
+The maintainer has authorized preparation for template publication following the applicable redistribution review. Reported upstream permissions and existing third-party license conditions remain applicable.
+
+See SOURCE-AVAILABILITY.md for archive locations and scope. This does not establish independent legal clearance or authorize an official Windows executable release.

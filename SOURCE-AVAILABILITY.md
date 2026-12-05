@@ -14,4 +14,20 @@ The following are recorded dependency revisions, not proof of exact linked-objec
 - GCC 14.2.0; Newlib 4.4.0.20231231: https://sourceware.org/pub/newlib/newlib-4.4.0.20231231.tar.gz
 - ndstool 2.3.1
 
-Windows dependencies are pinned in requirements-build.txt. The maintainer has prepared private v1.7.4 corresponding source and distribution license archives. These are not public downloads or a public source offer for binaries. Applicable source and notice obligations must be satisfied before public binary distribution. No compiled template or Windows executable is supplied here.
+Windows dependencies are pinned in requirements-build.txt.
+
+The source edition includes the verified compiled DSi template and the following companion archives:
+
+- [Corresponding source](distribution/GBA-Forwarder-Generator-v1.7.4-Corresponding-Source.zip)
+- [Distribution licenses](distribution/GBA-Forwarder-Generator-v1.7.4-Distribution-Licenses.zip)
+- [SHA-256 checksums](distribution/SHA256SUMS.txt)
+
+The source archive includes modified template source, build scripts, collected SDK source archives, Newlib source and patches, and selected Windows dependency source materials.
+
+The license archive includes collected template, SDK runtime and Windows dependency license notices.
+
+These archives preserve the verified preparation records, including historical draft statements and review qualifications. Their inclusion does not independently establish completeness of every applicable source obligation.
+
+The archived historical private build workflow is retained for provenance and is not an active public signing workflow.
+
+No standalone Windows executable is supplied in this repository.

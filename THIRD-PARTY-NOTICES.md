@@ -2,7 +2,7 @@
 
 Original application: GPL-3.0-or-later. Modified NTR Forwarder: https://github.com/RocketRobz/NTR_Forwarder, commit `722da5cf839ed19b784135d0ed88a805ceff316a`. Preserve upstream copyright notices, COPYING, GPL-3 and MPL-2.0 texts, and individual source headers. See the template LICENSING-AUDIT.md for observed GPL, BSD, MIT, zlib and MPL terms and unresolved provenance questions. Maintainer reports upstream permission for modification and GPLv3 source redistribution; exact terms and grantor authority have not been independently reviewed. No blanket relicensing of third-party code.
 
-SDK and Windows dependencies are not bundled in this source edition. See SOURCE-AVAILABILITY.md and requirements-build.txt for references. The following historical inventory concerns private binary builds only; it is not a final distribution notice bundle.
+The compiled DSi template includes linked SDK components. SDK source materials and collected license notices are supplied in the companion archives. Windows executable dependencies are not supplied as an installed runtime in this source edition. See SOURCE-AVAILABILITY.md and requirements-build.txt for references. The following historical inventory concerns private binary builds only; it is not a final distribution notice bundle.
 
 
 
@@ -65,7 +65,7 @@ This inventory supplements existing notices.
 It does not replace complete original license
 texts or establish redistribution clearance.
 
-Private v1.7.4 distribution license and corresponding source packages have been prepared. The maintainer reports positive Microsoft redistribution clarification; exact terms have not been independently reviewed. Final applicable notices, source obligations and licensing compatibility remain to be resolved before public binary distribution.
+The v1.7.4 distribution license and corresponding-source packages were originally prepared privately and are now included as companion archives in the source edition. The maintainer reports positive Microsoft redistribution clarification; exact terms have not been independently reviewed. The maintainer has completed the preparation-stage redistribution review and authorized template publication. Applicable notices, source obligations and licensing compatibility remain relevant to distribution. Official Windows executable publication remains subject to final release approval.
 
 ## Runtime source review
 
@@ -93,3 +93,13 @@ runtime license exceptions remain subject to review.
 The maintainer reports that Microsoft confirmed redistribution of the bundled runtime DLLs in the standalone executable through public GitHub releases alongside GPL-3.0-or-later application code, with no additional requirements; upstream permission covers modification, GPLv3 source redistribution, compiled template redistribution, bundling and public GitHub distribution; devkitPro gave the go-ahead. Original responses and grantor authority have not been independently reviewed. Applicable third-party terms remain in force.
 
 Declared dependency versions are unchanged. The prior inventory comparison reported no added or removed named archive entries; this does not establish binary identity or exact internal versions.
+
+## Included template and companion materials
+
+The included DSi template matches the independently reproduced 368640-byte template.
+
+The distribution directory contains the verified corresponding-source and distribution-license archives, including collected GCC runtime, Newlib, libnds, libfat, Maxmod and startup licensing materials.
+
+All original notices, applicable exceptions and third-party license conditions remain in force.
+
+The historical inventory and earlier review statements above are retained for provenance. Official Windows executable publication remains a separate approval and signing process.

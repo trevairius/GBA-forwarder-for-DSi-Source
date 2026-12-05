@@ -74,7 +74,7 @@ the signing provider where applicable.
 
 ## Current restrictions
 
-The original development repository remains private. This separate source edition excludes compiled binaries and the executable workflow.
+The original development repository remains private. This separate source edition permits the verified root GBA-Template.nds and companion source and license archives following publication review. Standalone Windows executables and the active executable workflow remain excluded.
 
 No signing provider is currently configured.
 

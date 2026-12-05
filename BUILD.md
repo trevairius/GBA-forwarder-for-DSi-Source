@@ -2,7 +2,11 @@
 
 ## 1. Build environment
 
-The public source repository excludes the compiled DSi template and Windows executable. The maintainer reconstructed the template in an isolated SDK and built and tested the application from a fresh public checkout. See SOURCE-AVAILABILITY.md for dependency sources and BUILD-VERIFICATION.md for results.
+This source edition includes the verified compiled DSi template but excludes the standalone Windows executable. The maintainer reconstructed the template in an isolated SDK and built and tested the application from a fresh public checkout. See SOURCE-AVAILABILITY.md for dependency sources and BUILD-VERIFICATION.md for results.
+
+For a normal Windows application build, use the included GBA-Template.nds and proceed directly to section 6.
+
+Sections 2 through 5 describe optional independent DSi template reconstruction. The Windows application build does not require an installed DSi SDK when the verified template is present.
 
 ## 2. DSi SDK requirements
 

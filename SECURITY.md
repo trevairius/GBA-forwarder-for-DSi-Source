@@ -68,4 +68,4 @@ described in RELEASE-POLICY.md.
 This policy remains a private publication draft.
 
 Private vulnerability reporting must be enabled
-and verified before public binary distribution.
+and verified before official Windows executable distribution.

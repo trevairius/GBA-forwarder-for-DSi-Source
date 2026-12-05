@@ -21,3 +21,6 @@ wheelhouse/
 *.p12
 *.key
 *.sav
+
+# Allow only the verified root DSi forwarder template.
+!/GBA-Template.nds
