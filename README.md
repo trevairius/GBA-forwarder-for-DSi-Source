@@ -1,6 +1,28 @@
 # GBA Forwarder Generator v1.7.4 — source edition
 
-Independent Windows utility for creating GBA game shortcuts for Nintendo DSi systems already configured with HiyaCFW. This source edition includes the verified compiled DSi template but excludes the standalone Windows executable. No signed release is available.
+<!-- PUBLIC-DOWNLOAD-V1.7.4 -->
+
+## Download for Windows
+
+[![Download for Windows](https://img.shields.io/badge/Windows-Download%20v1.7.4-22863a?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases/download/v1.7.4-preview/GBAForwarderStandalone-v1.7.4.exe)
+
+![Release status](https://img.shields.io/badge/Release-Unsigned%20Preview-yellow?style=flat-square)
+
+**Standalone Windows application - v1.7.4 (64-bit)**
+
+No Python installation, application installation or manual compilation required.
+
+- [Direct executable download](https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases/download/v1.7.4-preview/GBAForwarderStandalone-v1.7.4.exe)
+- [Release notes and all downloadable assets](https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases/tag/v1.7.4-preview)
+- [SHA-256 checksums](https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases/download/v1.7.4-preview/SHA256SUMS.txt)
+
+> [!WARNING]
+> This preview is unsigned. Windows may display security warnings. Do not disable antivirus protection or Smart App Control. The official signed release remains pending.
+
+<!-- END-PUBLIC-DOWNLOAD-V1.7.4 -->
+
+
+Independent Windows utility for creating GBA game shortcuts for Nintendo DSi systems already configured with HiyaCFW. This source edition includes the verified compiled DSi template. The standalone Windows executable is available separately through GitHub Releases as an unsigned v1.7.4 preview. The executable is not included in the source tree. The official signed release remains pending.
 
 ## Requirements
 Windows x64, a FAT32 SD card with working HiyaCFW SDNAND, GBARunner2 and nds-bootstrap, and game files you are authorized to use. Back up the SD card before installing titles. The standalone executable does not require Python; building from source requires Python 3.13 x64.
