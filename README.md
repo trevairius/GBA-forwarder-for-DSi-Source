@@ -8,6 +8,10 @@
 
 ![Release status](https://img.shields.io/badge/Release-Unsigned%20Preview-yellow?style=flat-square)
 
+<p align="center">
+  <img src="./GBA-Forwarder-GitHub-Banner.png" alt="GBA Forwarder Generator v1.7.4 — Application and Nintendo DSi showcase" width="100%">
+</p>
+
 **Standalone Windows application - v1.7.4 (64-bit)**
 
 No Python installation, application installation or manual compilation required.
