@@ -31,3 +31,116 @@ These archives preserve the verified preparation records, including historical d
 The archived historical private build workflow is retained for provenance and is not an active public signing workflow.
 
 No standalone Windows executable is supplied in this repository.
+
+
+## Subsequent branding candidate source availability
+
+The original unsigned v1.7.4 preview was publicly released
+and its downloadable assets were checksum verified.
+
+The subsequent branding candidate is identified by the
+following standalone executable SHA256:
+
+b1f5351bac9c1d4e4ab70710d1b0b801f7d7c48892e8a946628c9180979dc1d5
+
+Its updated corresponding-source package contains the
+replacement artwork, matching build input manifest,
+unchanged application source, unchanged PyInstaller
+specification and verified embedded DSi template.
+
+The existing SDK and Windows dependency source materials
+are retained. Embedded native binaries match 43/43,
+Python base library file contents match 154/154, and the
+embedded PYZ archive is byte-identical.
+
+The original preview assets remain separate from the
+subsequent branding candidate.
+
+Public release and source download locations:
+
+https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases
+
+The branding candidate requires its own matching source
+and license packages and separate publication approval.
+Earlier preview packages must not be represented as
+the updated branding candidate's corresponding source.
+
+Historical source availability and permission qualifications
+remain applicable. Complete independent source-to-binary
+correspondence and legal clearance are not established.
+
+
+## Authorized branding preview distribution index - v1.7.4-preview.2
+
+Distribution preparation date: 2026-12-08.
+
+The maintainer authorized a separate unsigned branding
+prerelease under the tag `v1.7.4-preview.2`.
+
+The application version remains 1.7.4. The original
+`v1.7.4-preview` release and distribution materials
+remain preserved.
+
+### Branding preview distribution materials
+
+- [Corresponding-source archive](distribution/v1.7.4-preview.2/GBA-Forwarder-Generator-v1.7.4-Corresponding-Source.zip)
+- [Distribution-license archive](distribution/v1.7.4-preview.2/GBA-Forwarder-Generator-v1.7.4-Distribution-Licenses.zip)
+- [Repository archive checksums](distribution/v1.7.4-preview.2/SHA256SUMS.txt)
+
+Authorized executable:
+
+GBAForwarderStandalone-v1.7.4.exe
+
+Executable size: 22521882 bytes.
+
+Executable SHA-256:
+
+b1f5351bac9c1d4e4ab70710d1b0b801f7d7c48892e8a946628c9180979dc1d5
+
+Corresponding-source archive SHA-256:
+
+b4121c2d74693417d53573bd84f815ff2d10c8fa6c4f2ceb1133ac84c4720812
+
+Distribution-license archive SHA-256:
+
+2a3118900edd09287ea2f7e331924ec10bf964a41c5ae4e7bdadad3223842c71
+
+### Release availability
+
+The executable is intended for distribution as a GitHub
+prerelease asset, not as a tracked source repository file.
+
+Official release listing:
+
+https://github.com/trevairius/GBA-forwarder-for-DSi-Source/releases
+
+Publication remained pending when this index was prepared.
+
+The release-specific SHA256SUMS.txt covers the executable
+and both distribution archives. The repository checksum
+manifest covers only the two repository archives.
+
+### Historical records and licensing
+
+Earlier source availability records remain preserved as
+historical documentation.
+
+The corresponding-source archive includes the subsequent
+candidate-specific maintainer authorization in
+Documentation/RELEASE-POLICY.md.
+
+Archived preparation records may describe an earlier
+pending-authorization state.
+
+This public repository index is maintained outside the
+corresponding-source archive to avoid circular archive
+checksum references.
+
+Existing licensing terms, applicable source availability
+obligations, redistribution conditions, third-party
+notices and security reporting procedures remain applicable.
+
+The branding executable remains unsigned. SignPath approval
+has not been obtained. Independent legal and security
+certification and complete Windows executable
+reproducibility remain unestablished.

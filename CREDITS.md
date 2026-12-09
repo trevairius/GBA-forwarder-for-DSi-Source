@@ -15,3 +15,22 @@ illustrations are rendered programmatically.
 
 See ARTWORK-PROVENANCE.md for additional details
 and review limitations.
+
+
+## Subsequent branding artwork
+
+The replacement purple handheld artwork was supplied by
+the maintainer, with OpenAI ChatGPT assistance in preparing
+the Windows ICO and PNG formats.
+
+The maintainer confirmed rights to use and distribute
+the replacement artwork.
+
+The existing embedded DSi template artwork and upstream
+attributions remain unchanged.
+
+See ARTWORK-PROVENANCE.md in the project source or
+corresponding-source documentation for the artwork history,
+verification results and review limitations.
+
+Independent artwork rights clearance has not been established.

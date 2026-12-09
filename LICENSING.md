@@ -52,3 +52,27 @@ The source edition includes the verified compiled DSi template together with its
 The maintainer has authorized preparation for template publication following the applicable redistribution review. Reported upstream permissions and existing third-party license conditions remain applicable.
 
 See SOURCE-AVAILABILITY.md for archive locations and scope. This does not establish independent legal clearance or authorize an official Windows executable release.
+
+
+## Subsequent branding distribution status
+
+The original unsigned v1.7.4 preview was publicly released
+under its narrowly scoped release policy exception.
+
+The subsequent branding candidate retains the original
+application code license and applicable third-party terms.
+
+The maintainer confirmed rights to use and distribute the
+replacement artwork. No blanket relicensing of third-party
+materials is implied.
+
+The inspected embedded native binaries and Python library
+contents match the original verified executable.
+
+Existing third-party copyright notices, license texts,
+source availability requirements and redistribution
+conditions remain applicable.
+
+The subsequent candidate requires separate publication
+authorization. Independent legal clearance has not
+been established.

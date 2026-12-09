@@ -8,3 +8,30 @@ Copy the .sha256 alongside the EXE. Compare Get-FileHash -Algorithm SHA256 with 
 The maintainer completed local, private cloud and independent public source Windows builds and reported 30/30 successful functional tests. See BUILD-VERIFICATION.md. Independent malware analysis and security certification have not been established. The application and DSi template source are included for review; compiled binaries are excluded.
 
 **v1.7.4 candidate:** No bundled external catalog or remote artwork downloads. Local artwork and optional local catalog import are supported. The maintainer reported successful Windows testing of both local and private cloud builds. Licensing evidence and artwork creation history have been collected. Draft distribution license and corresponding source packages have been prepared. Final redistribution review remains pending.
+
+
+SUBSEQUENT PUBLICATION STATUS
+
+The public source repository includes the verified
+compiled DSi template with companion source and license
+materials. Standalone Windows executables remain excluded
+from the repository source tree.
+
+The original reviewed unsigned Windows preview was
+distributed separately through GitHub Releases under
+the narrow exception in RELEASE-POLICY.md.
+
+A subsequent branding candidate completed isolated
+compilation and 14/14 maintainer-reported targeted checks.
+Its native dependency binaries, Python base library file
+contents, PYZ archive and DSi template match the previously
+verified embedded components within the inspected scope.
+
+The subsequent candidate is not yet publicly authorized.
+No signing provider or signing certificate is configured.
+
+Do not disable Windows security protections to run
+an unsigned executable.
+
+Independent malware analysis, security certification
+and independent legal clearance remain unestablished.

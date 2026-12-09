@@ -81,3 +81,76 @@ establish copyright ownership or guarantee
 non-infringement.
 
 The maintainer confirmed all six artwork provenance statements and chose the redesign. The redesign reduces resemblance but does not establish independent rights clearance.
+
+
+## Application branding update - 2026-12-08
+
+The maintainer selected a replacement application
+branding design depicting a stylized purple
+handheld gaming device with a green display.
+
+The replacement artwork was supplied by the
+maintainer and prepared in PNG and Windows ICO
+formats with assistance from OpenAI ChatGPT.
+
+The maintainer confirmed that the replacement
+artwork has appropriate usage and distribution
+rights. This confirmation is maintainer-reported
+and is not independent legal certification.
+
+### Replacement artwork files
+
+- Forwarder.ico
+- Forwarder-icon.png
+
+SHA-256 checksums:
+
+- Forwarder.ico:
+  ada74f153ea1e77ea1a4b54e12345818837c9409f53a3a475e5e9602abb880f5
+- Forwarder-icon.png:
+  5a3702444a8337dc3e3a08814d7929a9adf93588b49748f438541c67ef3487e2
+
+The ICO is used for Windows executable branding,
+the application window icon and neutral default
+forwarder artwork.
+
+The PNG is retained as a project branding asset.
+
+The existing default artwork generation logic
+remains unchanged. Newly generated forwarders
+using neutral artwork may reflect the replacement
+design. Existing installed forwarders are not
+automatically modified.
+
+The compiled DSi template, template icon.bmp,
+application source code and game identification
+metadata were not modified by this branding update.
+
+The original application artwork and historical
+verification records are retained in project
+backups. Previously published release artifacts
+are preserved.
+
+The replacement artwork is not presented as
+official Nintendo branding. Existing trademark,
+licensing and review limitations remain applicable.
+
+At the time of this record, the replacement
+Windows executable has not yet been compiled
+or functionally verified.
+
+
+## Branding verification results
+
+The replacement purple handheld artwork was compiled into
+the standalone Windows application. The maintainer reported
+six successful visual checks and eight successful targeted
+functional regression checks, including physical DSi launches
+with default and custom artwork.
+
+The embedded Forwarder.ico matches the replacement artwork.
+The embedded DSi template remains byte-identical to the
+previously verified template.
+
+These results do not constitute independent artwork rights
+clearance or security certification.

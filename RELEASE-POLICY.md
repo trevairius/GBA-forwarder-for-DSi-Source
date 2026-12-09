@@ -115,3 +115,76 @@ unreviewed executables or arbitrary signing requests.
 The official signed release remains subject to the approved
 build workflow, signing authorization and verification
 requirements described above.
+
+
+## Authorized unsigned branding preview - v1.7.4-preview.2
+
+Maintainer authorization date: 2026-12-08.
+
+The maintainer explicitly authorized the verified GBA
+Forwarder Generator v1.7.4 branding executable for
+publication as a separate unsigned GitHub prerelease.
+
+Authorized release tag:
+v1.7.4-preview.2
+
+Authorized executable:
+GBAForwarderStandalone-v1.7.4.exe
+
+Application version: 1.7.4
+Windows file version: 1.7.4.0
+Executable size: 22521882 bytes
+Authenticode signature status: NotSigned
+
+Authorized executable SHA-256:
+
+b1f5351bac9c1d4e4ab70710d1b0b801f7d7c48892e8a946628c9180979dc1d5
+
+This exception applies exclusively to the executable
+matching the exact SHA-256 above.
+
+The maintainer confirmed the following release evidence:
+
+- Branding visual verification: 6/6 passed.
+- Branding targeted functional verification: 8/8 passed.
+- Historical functional verification: 30/30 passed.
+- Embedded native dependency identity: 43/43.
+- Python base library file content identity: 154/154.
+- Embedded PYZ archive: byte-identical.
+- Embedded DSi template: byte-identical.
+- Repository security controls: 6/6 enabled.
+- Dependabot open alerts: zero reported.
+- Secret scanning open alerts: zero reported.
+- Code scanning open alerts: zero reported.
+
+Publication conditions:
+
+1. Publish only the authorized executable checksum.
+2. Include matching corresponding-source and distribution
+   license archives and verified SHA-256 checksums.
+3. Complete final package verification before publication.
+4. Clearly identify the executable as unsigned.
+5. Publish as a separate prerelease, not as the official
+   signed release or the latest stable release.
+6. Preserve the original v1.7.4-preview release and assets.
+7. Retain applicable third-party notices, source materials,
+   redistribution conditions and security reporting procedures.
+8. Reserve v1.7.4 for the intended official signed release.
+
+This exception supplements the earlier candidate-specific
+unsigned preview authorization. It does not revoke or
+replace the earlier authorization.
+
+No other unsigned executable is authorized by this exception.
+
+SignPath approval has not been obtained. No approved public
+signing workflow or signing identity is established.
+
+The maintainer's reported security review does not establish
+independent security certification or prove the absence of
+all vulnerabilities. Independent legal certification and
+complete Windows executable reproducibility remain
+unestablished.
+
+Publication remains conditional on final distribution
+verification and completion of the release procedure.

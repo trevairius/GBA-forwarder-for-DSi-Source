@@ -98,3 +98,36 @@ and confirmed by the maintainer.
 Official signed Windows distribution remains
 subject to signing provider approval, protected
 workflow configuration and final verification.
+
+
+## Subsequent branding candidate verification
+
+The subsequent v1.7.4 branding candidate completed an
+isolated Windows build and maintainer-reported visual
+and targeted functional verification (14/14).
+
+The embedded dependency comparison established:
+
+- Native binary byte identity: 43/43.
+- Python base library file content identity: 154/154.
+- Embedded PYZ archive byte identity.
+- Embedded DSi template byte identity.
+- No added or removed outer archive entries.
+
+The replacement artwork is the intended embedded asset
+change. The base library ZIP entry ordering also differs.
+
+These comparisons do not establish complete executable
+reproducibility, independent malware analysis or security
+certification.
+
+The candidate remains unsigned and requires separate
+authorization under RELEASE-POLICY.md before publication.
+
+Review current repository security alerts before approving
+any subsequent release. Previously reported alert status
+is historical and must not be treated as a current scan.
+
+The SignPath Foundation application was submitted but
+was not approved at this time. Official signing remains
+pending.

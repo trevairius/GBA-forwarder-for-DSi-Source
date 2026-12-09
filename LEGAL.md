@@ -35,3 +35,27 @@ The source edition includes the verified compiled template, modified source and 
 Earlier publication-hold statements record the preparation-stage status. Official Windows executable publication remains pending signing and release approval.
 
 Reported permissions are not independent legal certification. Existing artwork, upstream licensing, source correspondence and other legal qualifications remain applicable.
+
+
+## Subsequent publication and branding status
+
+The original verified unsigned v1.7.4 preview was publicly
+released under the narrow exception in RELEASE-POLICY.md.
+
+The maintainer confirmed rights to use and distribute the
+replacement application artwork. This confirmation is not
+independent legal clearance.
+
+The subsequent branding candidate retains the existing
+application source and embedded DSi template. Its native
+dependency binaries match the original verified executable.
+
+Applicable third-party license, notice, corresponding
+source and redistribution obligations remain in effect.
+
+The SignPath Foundation application was submitted but was
+not approved at this time. Official signed distribution
+remains pending.
+
+The new unsigned branding candidate requires updated
+distribution materials and separate publication approval.

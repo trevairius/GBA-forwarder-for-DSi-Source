@@ -13,3 +13,25 @@ a digitally signed release or authorization to sign
 a locally uploaded executable.
 
 All official signing requirements remain unchanged.
+
+
+## Subsequent SignPath application status
+
+The maintainer submitted a SignPath Foundation application.
+The application was not approved at this time because
+broader public recognition and community adoption were
+required.
+
+The project may reapply after establishing additional
+public visibility and adoption.
+
+No signing provider, signing certificate or approved
+signing workflow is currently configured.
+
+The original unsigned preview remains distinct from the
+pending official signed release. Any subsequent unsigned
+candidate requires its own narrowly scoped authorization
+under RELEASE-POLICY.md.
+
+This status supersedes earlier statements describing the
+formal application as not yet submitted.

@@ -1,0 +1,2 @@
+b4121c2d74693417d53573bd84f815ff2d10c8fa6c4f2ceb1133ac84c4720812  GBA-Forwarder-Generator-v1.7.4-Corresponding-Source.zip
+2a3118900edd09287ea2f7e331924ec10bf964a41c5ae4e7bdadad3223842c71  GBA-Forwarder-Generator-v1.7.4-Distribution-Licenses.zip

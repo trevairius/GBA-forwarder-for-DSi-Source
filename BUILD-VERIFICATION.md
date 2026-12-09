@@ -75,3 +75,45 @@ Combined results: 30/30 PASS. Reported failures: 0. Independent build observatio
 - Windows executable byte-for-byte reproducibility has not been established.
 - Functional testing is not a comprehensive security audit.
 - Code-signing approval is not established by these results.
+
+
+## Subsequent branding-only build
+
+A separate Windows build was completed on 2026-12-08 using
+Python 3.13.17 and PyInstaller 6.22.3.
+
+Executable: GBAForwarderStandalone-v1.7.4.exe
+File version: 1.7.4.0
+Product version: 1.7.4
+Size: 22521882 bytes
+Signature status: NotSigned
+
+SHA256:
+b1f5351bac9c1d4e4ab70710d1b0b801f7d7c48892e8a946628c9180979dc1d5
+
+The isolated build completed successfully. All seven
+hash-locked build inputs were verified.
+
+Comparison against the original verified executable:
+
+- Outer archive entries: 1106 in each executable.
+- Identical extracted entries: 1104.
+- Changed extracted entries: Forwarder.ico and base_library.zip.
+- Native binaries: 43/43 exact SHA256 matches.
+- Python PYZ module inventory: 547/547 matching names.
+- PYZ archive: byte-identical.
+- Base library: 154/154 identical extracted file contents.
+- Base library ZIP entry ordering differs.
+- Added or removed embedded entries: zero.
+- Embedded replacement artwork: verified.
+- Embedded DSi template: exact binary match.
+
+The maintainer reported 6/6 visual checks and 8/8 targeted
+branding regression checks passed.
+
+The historical 30/30 functional results apply to earlier
+builds and were not repeated for this branding candidate.
+
+Complete executable byte reproducibility, independent
+security certification and independent legal clearance
+have not been established.

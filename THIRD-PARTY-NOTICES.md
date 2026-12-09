@@ -103,3 +103,44 @@ The distribution directory contains the verified corresponding-source and distri
 All original notices, applicable exceptions and third-party license conditions remain in force.
 
 The historical inventory and earlier review statements above are retained for provenance. Official Windows executable publication remains a separate approval and signing process.
+
+
+## Subsequent branding dependency verification
+
+The subsequent unsigned branding executable was compared
+with the original verified unsigned reference executable.
+
+Original reference SHA256:
+2c2326cd0b13309016ed96a050fd60c35fcf63f42a372ef87e1b119d28c76f56
+
+Branding candidate SHA256:
+b1f5351bac9c1d4e4ab70710d1b0b801f7d7c48892e8a946628c9180979dc1d5
+
+Comparison results:
+
+- Outer archive entries: 1106 in each executable.
+- Added or removed outer archive entries: zero.
+- Identical extracted outer entries: 1104.
+- Native dependency binary identity: 43/43.
+- Python base library file content identity: 154/154.
+- Embedded PYZ archive: byte-identical.
+- Embedded DSi template: byte-identical.
+- Replacement Forwarder.ico: verified.
+
+The two changed extracted outer entries are Forwarder.ico
+and base_library.zip. The base library contains identical
+file contents, with different ZIP entry ordering.
+
+No new third-party dependency components were identified
+within the inspected embedded archive inventory.
+
+The existing dependency source materials and license
+notices are retained for the branding candidate.
+
+The original unsigned preview was publicly released.
+The subsequent branding candidate remains subject to
+separate publication approval.
+
+These comparisons do not establish complete executable
+reproducibility, independent security certification or
+independent legal clearance.
